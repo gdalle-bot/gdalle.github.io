@@ -17,7 +17,7 @@ Lecturer:
 
 Lecturer:
 
-- RO-transport: [**Recherche opérationnelle et transports**](https://educnet.enpc.fr/course/view.php?id=678)
+- 1ROPT: [**Recherche opérationnelle et transports**](https://educnet.enpc.fr/course/view.php?id=678)
 
 Teaching assistant:
 
