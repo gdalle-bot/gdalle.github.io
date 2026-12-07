@@ -7,14 +7,17 @@ nav: true
 nav_order: 5
 ---
 
-## MPRO (2025-ongoing)
+## MPRO (2026)
 
-Guest lecturer:
+Lecturer:
 
-- APOC: [**Deep learning for combinatorial optimization**](https://uma.ip-paris.fr/mpro/seconde-annee-du-mpro/apprentissage-profond-pour-les-problemes-doptimisation-combinatoire-apoc) ([slides](https://github.com/gdalle/MPROCourses/tree/main/ROAPA))
-- DECO: [**Decomposition methods for integer programming**](https://uma.ip-paris.fr/mpro/seconde-annee-du-mpro/methodes-de-decomposition-en-programmation-lineaire-en-nombres-entiers-deco) ([notes](https://github.com/gdalle/MPROCourses/tree/main/DECO))
+- RORT: [**Recherche opérationnelle pour les réseaux et le transport**](https://uma.ensta.ip-paris.fr/mpro/recherche-operationnelle-pour-les-reseaux-et-le-transport-rort)
 
 ## ENPC (2025-ongoing)
+
+Lecturer:
+
+- RO-transport: [**Recherche opérationnelle et transports**](https://educnet.enpc.fr/course/view.php?id=678)
 
 Teaching assistant:
 
@@ -24,6 +27,13 @@ Teaching assistant:
 Guest lecturer:
 
 - MCNDU: [**Mobilité connectée : nouvelles données, nouveaux usages**](https://educnet.enpc.fr/enrol/index.php?id=792) ([slides](https://gdalle.github.io/intro-ml/))
+
+## MPRO (2025)
+
+Guest lecturer:
+
+- APOC: [**Deep learning for combinatorial optimization**](https://uma.ip-paris.fr/mpro/seconde-annee-du-mpro/apprentissage-profond-pour-les-problemes-doptimisation-combinatoire-apoc) ([slides](https://github.com/gdalle/MPROCourses/tree/main/ROAPA))
+- DECO: [**Decomposition methods for integer programming**](https://uma.ip-paris.fr/mpro/seconde-annee-du-mpro/methodes-de-decomposition-en-programmation-lineaire-en-nombres-entiers-deco) ([notes](https://github.com/gdalle/MPROCourses/tree/main/DECO))
 
 ## EPFL (2023-2024)
 
@@ -43,7 +53,7 @@ Teaching assistant and lecturer:
 Teaching assistant and lecturer:
 
 - 1OPTI: [**Introduction to optimization**](https://educnet.enpc.fr/enrol/index.php?id=567)
-- REOP: [**Operations research**](https://gdalle.github.io/REOP2021/) (second year)
+- REOP: [**Operations research**](https://educnet.enpc.fr/enrol/index.php?id=1215) ([website](https://gdalle.github.io/REOP2021/))
 
 Co-creator of industry-inspired optimization challenges:
 
